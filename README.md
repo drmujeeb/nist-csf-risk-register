@@ -275,8 +275,8 @@ MJ-DC1 runs a prerelease Windows Server 2025 ARM64 build (26212), which is not a
 ## Governance
 
 - **Risk owners** are named roles, each accountable for delivering their treatment by the target date.
-- **Residual risk acceptance:** the Director of IT formally accepts remaining residual risk once remediation is verified. Every Moderate residual needs documented acceptance: RSK-001 and RSK-004 (impact-5 floor), RSK-003, RSK-006, RSK-008, and RSK-009 (proposed for acceptance in the lab).
-- **Review cycle:** the register is reviewed quarterly, and whenever a significant change, incident or audit finding occurs.
+- **Residual risk acceptance:** the Director of IT formally accepts the remaining residual risk once remediation is verified. Every Moderate residual needs documented acceptance: RSK-001 and RSK-004 (impact-5 floor), RSK-003, RSK-006, RSK-008, and RSK-009 (proposed for acceptance in the lab).
+- **Review cycle:** the register is reviewed quarterly, and whenever a significant change, incident, or audit finding occurs.
 
 ## Revision history
 
@@ -289,7 +289,8 @@ MJ-DC1 runs a prerelease Windows Server 2025 ARM64 build (26212), which is not a
 ## Framework references
 
 - NIST, *The NIST Cybersecurity Framework (CSF) 2.0*, NIST CSWP 29, February 2024. [doi.org/10.6028/NIST.CSWP.29](https://doi.org/10.6028/NIST.CSWP.29)
-- HIPAA Security Rule, 45 CFR Part 164, Subpart C: administrative safeguards (§ 164.308), business associate requirements (§ 164.314) and technical safeguards (§ 164.312).
+- NIST, [CSF 2.0 Reference Tool](https://csrc.nist.gov/projects/cybersecurity-framework/filters#/csf/filters): the official searchable Core, used to look up Subcategory wording and Implementation Examples.
+- HIPAA Security Rule, 45 CFR Part 164, Subpart C: administrative safeguards (§ 164.308), technical safeguards (§ 164.312) and business associate requirements (§ 164.314). [Regulation text (eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C) · [HHS summary](https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations)
 
 ## Notes on Limitations
 
