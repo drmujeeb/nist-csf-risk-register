@@ -4,7 +4,7 @@
 
 > This is a point-in-time assessment. Statuses and target dates are as of Nov 26, 2026, and the remediations were planned, not carried out.
 
-A baseline cybersecurity risk assessment of Northstar Medical Group's identity environment, mapped to the **NIST Cybersecurity Framework (CSF) 2.0** and the **HIPAA Security Rule**. It follows on from my [Active Directory rebuild](https://github.com/drmujeeb/active-directory-iam-lab) of the same environment. Of the nine risks, five are gaps I observed in that lab, one combines a lab gap with the scenario, and three come from the training scenario's description of Northstar.
+A baseline cybersecurity risk assessment of the identity environment at Northstar Medical Group, a fictional healthcare company. It is mapped to the **NIST Cybersecurity Framework (CSF) 2.0** and the **HIPAA Security Rule**. It follows on from my [Active Directory rebuild](https://github.com/drmujeeb/active-directory-iam-lab) of the same environment. Out of the nine risks, five are gaps I observed in that lab, one combines a lab gap with the scenario, and three come from the training scenario's description of Northstar.
 
 In CSF terms, this register is the output of **Organizational Profile step 4**: "Analyze the gaps between the Current and Target Profiles, and create an action plan."
 
